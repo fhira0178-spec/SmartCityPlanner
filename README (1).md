@@ -404,8 +404,9 @@ E = number of roads
 - Hashing (search and delete in hash table): O(1) average, O(V) worst
 - BFS: O(V + E)
 - DFS: O(V + E)
-- Kruskal: O(V^2 + E log E)
+- Kruskal: O(V² + E log E)
 - Prim: O(E log E)
 - Dijkstra: O(E log E)
-- Floyd-Warshall: O(V^3)
-- Choosing the fire station: O(V^2)
+- Floyd-Warshall: O(V³)
+- Choosing the fire station: O(V²)
+Space: O(V²) for the matrix and O(V + E) for the adjacency list. The arrays have a fixed capacity of 50 locations.
