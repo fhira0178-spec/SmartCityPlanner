@@ -409,4 +409,5 @@ E = number of roads
 - Dijkstra: O(E log E)
 - Floyd-Warshall: O(V³)
 - Choosing the fire station: O(V²)
+
 Space: O(V²) for the matrix and O(V + E) for the adjacency list. The arrays have a fixed capacity of 50 locations.
